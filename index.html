@@ -1,12 +1,22 @@
+
 <!doctype html>
 <html lang="pt-BR">
 <head>
-<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
 <meta name="theme-color" content="#faf8f3">
 <meta name="description" content="Alice e André — convite, confirmação de presença e álbum de fotos.">
 <meta property="og:title" content="Alice & André | Nosso casamento">
 <meta property="og:description" content="Será uma alegria celebrar esse momento ao seu lado.">
 <meta property="og:type" content="website">
+<meta property="og:url" content="https://alicesleite.github.io/nosso-casamento/">
+<meta property="og:image" content="https://alicesleite.github.io/nosso-casamento/file_000000000438820ebcff445966219f88.png">
+<meta property="og:image:secure_url" content="https://alicesleite.github.io/nosso-casamento/file_000000000438820ebcff445966219f88.png">
+<meta property="og:image:type" content="image/png">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Alice & André | Nosso casamento">
+<meta name="twitter:description" content="Será uma alegria celebrar esse momento ao seu lado.">
+<meta name="twitter:image" content="https://alicesleite.github.io/nosso-casamento/file_000000000438820ebcff445966219f88.png">
 <title>Alice & André | Nosso casamento</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -74,4 +84,5 @@ auth.auth.onAuthStateChange(async(_,s)=>{if(s&&admin)await showAdmin(s)});
 await eventInfo();await loadPortal();await gallery();
 if(admin){const {data}=await auth.auth.getSession();if(data.session)await showAdmin(data.session)}
 </script>
-</body></html>
+</body>
+</html>
